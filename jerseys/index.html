@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d25">
+<title>Jerseys — Starting XI</title>
+<meta name="description" content="Explore the 2026 soccer jersey catalog.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jerseys — Starting XI">
+<meta property="og:description" content="Explore the 2026 soccer jersey catalog.">
+<meta property="og:image" content="https://lineup.ryanbuxton.dev/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jerseys — Starting XI">
+<meta name="twitter:description" content="Explore the 2026 soccer jersey catalog.">
+<meta name="twitter:image" content="https://lineup.ryanbuxton.dev/social-preview.jpg">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#19362c;background:#f4f5ef}*{box-sizing:border-box}body{margin:0}.topbar{background:#102d25;color:white}.top-inner{max-width:1200px;margin:auto;padding:20px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.04em;font-size:1.3rem;text-decoration:none;color:white}.brand-mark{width:34px;height:34px;border:2px solid #b9ef76;border-radius:50%;display:grid;place-items:center;color:#b9ef76;font-size:1rem}.back{color:#c6d9ca;font-weight:700;font-size:.9rem;text-decoration:none}.back:hover{text-decoration:underline}main{max-width:1200px;margin:auto;padding:36px 5% 60px}h1{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.06em;margin:0 0 22px;color:#102d25}.search{width:100%;border:1px solid #d7e3d5;border-radius:10px;background:white;padding:15px 16px;font:inherit;color:#19362c;outline:none}.search:focus{border-color:#67a865;box-shadow:0 0 0 3px #a8d88a66}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.jersey{min-width:0;background:white;border:1px solid #e0e8dd;border-radius:12px;padding:clamp(14px,3vw,30px);display:flex;flex-direction:column;align-items:center;text-align:center}.jersey .shirt{display:block;width:100%;height:auto;aspect-ratio:100/59;filter:drop-shadow(0 5px 4px #173c2724)}.jersey h2{margin:18px 0 3px;font-size:clamp(1rem,2vw,1.2rem);letter-spacing:-.03em}.jersey p{margin:0;color:#789086;font-size:.82rem;font-weight:700}.empty{grid-column:1/-1;color:#6c8075}.credits{display:block;margin-top:25px;color:#668274;font-size:.8rem}@media(max-width:560px){.top-inner{padding:15px 5%}main{padding-top:28px}.grid{gap:9px}.jersey{padding:12px 8px}.jersey h2{margin-top:10px}.back{font-size:.8rem}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="top-inner"><a class="brand" href="../"><span class="brand-mark">✳</span> starting xi<span style="color:#b9ef76">.</span></a><a class="back" href="../">Lineup builder</a></div></header>
+<main><h1>Jerseys</h1><label for="search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Search jerseys</label><input class="search" id="search" type="search" placeholder="Search country or home / away" autocomplete="off"><div class="grid" id="grid"></div><a class="credits" href="../kits/ATTRIBUTION.md">Jersey artwork credits</a></main>
+<script src="../jerseys-data.js"></script>
+<script>
+(()=>{
+ const search=document.querySelector('#search'),grid=document.querySelector('#grid');
+ function render(){
+  const words=search.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+  const matches=kits.filter(k=>words.every(w=>(k.country+' '+k.type).toLocaleLowerCase().includes(w)));
+  grid.replaceChildren();
+  for(const kit of matches){
+   const card=document.createElement('article');card.className='jersey';
+   card.innerHTML=shirt(kits.indexOf(kit),kit,false);
+   const name=document.createElement('h2');name.textContent=kit.country;
+   const type=document.createElement('p');type.textContent=kit.type;
+   card.append(name,type);grid.append(card);
+  }
+  if(!matches.length){const empty=document.createElement('p');empty.className='empty';empty.textContent='No jerseys found.';grid.append(empty)}
+ }
+ search.addEventListener('input',render);render();
+})();
+</script>
+</body>
+</html>
