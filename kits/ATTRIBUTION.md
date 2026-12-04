@@ -1,0 +1,284 @@
+# 2026 World Cup kit illustrations
+
+Kit components are from [Wikimedia Commons](https://commons.wikimedia.org/wiki/2026_FIFA_World_Cup_kits). Each file is drawn over its documented kit background color; components are displayed together as a shirt. File pages contain original authorship, licenses, and version history.
+
+- [File:Kit body alg26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_alg26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body alg26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_alg26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body arg26aA wc.png](https://commons.wikimedia.org/wiki/File%3AKit_body_arg26aA_wc.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body arg26hA wc.png](https://commons.wikimedia.org/wiki/File%3AKit_body_arg26hA_wc.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body aus26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_aus26a.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body aus26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_aus26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body aut26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_aut26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body aut26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_aut26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body bel26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_bel26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body bel26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_bel26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body bih26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_bih26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body bih26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_bih26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body bra26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_bra26a.png) — NeoRibeiro; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit body bra26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_bra26h.png) — WikipedyjniAK; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit body can26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_can26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body can26t.png](https://commons.wikimedia.org/wiki/File%3AKit_body_can26t.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body civ26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_civ26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body civ26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_civ26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cod2526a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cod2526a.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cod2526h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cod2526h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body col26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_col26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body col26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_col26hA.png) — User34790; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit body cpv26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cpv26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cpv26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cpv26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cro26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cro26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cro26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cro26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cur26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cur26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cur26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cur26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cze26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cze26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body cze26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_cze26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ecu26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ecu26a.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ecu26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ecu26h.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body egy26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_egy26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body egy26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_egy26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body eng26A.png](https://commons.wikimedia.org/wiki/File%3AKit_body_eng26A.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body eng26H.png](https://commons.wikimedia.org/wiki/File%3AKit_body_eng26H.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body esp26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_esp26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body esp26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_esp26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body fra26H.png](https://commons.wikimedia.org/wiki/File%3AKit_body_fra26H.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body fra26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_fra26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ger26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ger26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ger26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ger26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body gha26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_gha26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body gha26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_gha26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body hai26A1.png](https://commons.wikimedia.org/wiki/File%3AKit_body_hai26A1.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body hai26H1.png](https://commons.wikimedia.org/wiki/File%3AKit_body_hai26H1.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body iraq26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_iraq26a.png) — Hashim-afc; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit body iraq26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_iraq26h.png) — Hashim-afc; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit body irn26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_irn26a.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body irn26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_irn26h.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body jor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_jor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body jor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_jor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body jpn26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_jpn26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body jpn26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_jpn26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body kor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_kor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body kor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_kor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ksa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ksa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ksa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ksa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body mex26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_mex26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body mex26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_mex26h.png) — User34790; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit body mrc26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_mrc26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body mrc26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_mrc26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ned26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ned26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body ned26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_ned26h.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body nor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_nor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body nor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_nor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body nze26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_nze26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body nzl26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_nzl26h.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body pan26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_pan26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body pan26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_pan26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body par26A.png](https://commons.wikimedia.org/wiki/File%3AKit_body_par26A.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit body par26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_par26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body por26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_por26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body por26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_por26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body qat26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_qat26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body qat26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_qat26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body rsa26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_rsa26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body rsa26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_rsa26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body sco26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_sco26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body sco26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_sco26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body sen26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_sen26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body sen26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_sen26h.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit body sui26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_sui26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body sui26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_sui26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body swe26aA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_swe26aA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body swe26hA.png](https://commons.wikimedia.org/wiki/File%3AKit_body_swe26hA.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body tun26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_tun26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body tun26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_tun26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body tur26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_tur26a.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body tur26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_tur26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body uru26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_uru26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body uru26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_uru26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body usa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_usa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body usa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_usa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body uzb26a.png](https://commons.wikimedia.org/wiki/File%3AKit_body_uzb26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit body uzb26h.png](https://commons.wikimedia.org/wiki/File%3AKit_body_uzb26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm alg26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_alg26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm alg26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_alg26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm arg26A.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_arg26A.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm arg26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_arg26h.png) — User34790; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit left arm aus26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_aus26a.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm aus26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_aus26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm aut26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_aut26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm aut26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_aut26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm bel26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_bel26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm bel26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_bel26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm bih26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_bih26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm bra26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_bra26a.png) — NeoRibeiro; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit left arm bra26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_bra26h.png) — WikipedyjniAK; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit left arm can26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_can26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm can26t.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_can26t.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm civ26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_civ26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cod2526a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cod2526a.png) — Irypixel; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cod2526h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cod2526h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm col26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_col26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm col26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_col26h.png) — User34790; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cpv26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cpv26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cpv26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cpv26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cro26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cro26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cro26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cro26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cur26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cur26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cur26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cur26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cze26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cze26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm cze26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_cze26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ecu26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ecu26a.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ecu26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ecu26h.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm egy26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_egy26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm eng26A.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_eng26A.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm eng26H.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_eng26H.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm esp26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_esp26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm esp26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_esp26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm fra26H.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_fra26H.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm fra26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_fra26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ger26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ger26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ger26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ger26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm gha26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_gha26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm gha26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_gha26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm hai26A.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_hai26A.png) — Mateo sou; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit left arm hai26H.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_hai26H.png) — Mateo sou; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit left arm iraq26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_iraq26a.png) — Hashim-afc; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit left arm iraq26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_iraq26h.png) — Hashim-afc; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit left arm irn26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_irn26a.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm irn26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_irn26h.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm jor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_jor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm jor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_jor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm jpn26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_jpn26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm jpn26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_jpn26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm kor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_kor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm kor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_kor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ksa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ksa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ksa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ksa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm mex26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_mex26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm mex26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_mex26h.png) — User34790; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit left arm mrc26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_mrc26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm mrc26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_mrc26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ned26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ned26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm ned26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_ned26h.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm nor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_nor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm nor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_nor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm nze26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_nze26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm nzl26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_nzl26h.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm pan26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_pan26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm pan26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_pan26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm par26A.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_par26A.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit left arm par26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_par26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm por26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_por26a.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit left arm por26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_por26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm qat26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_qat26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm qat26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_qat26h.png) — User34790; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm rsa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_rsa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm rsa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_rsa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm sco26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_sco26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm sco26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_sco26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm sen26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_sen26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm sen26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_sen26h.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit left arm sui26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_sui26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm sui26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_sui26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm swe26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_swe26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm swe26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_swe26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm tun26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_tun26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm tun26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_tun26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm tur26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_tur26a.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm tur26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_tur26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm uru26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_uru26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm uru26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_uru26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm usa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_usa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm usa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm_usa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit left arm.png](https://commons.wikimedia.org/wiki/File%3AKit_left_arm.png) — See file page; [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/).
+- [File:Kit right arm alg26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_alg26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm alg26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_alg26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm arg26A.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_arg26A.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm arg26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_arg26h.png) — User34790; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit right arm aus26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_aus26a.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm aus26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_aus26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm aut26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_aut26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm aut26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_aut26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm bel26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_bel26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm bel26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_bel26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm bih26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_bih26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm bra26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_bra26a.png) — NeoRibeiro; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit right arm bra26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_bra26h.png) — WikipedyjniAK; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit right arm can26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_can26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm can26t.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_can26t.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm civ26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_civ26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cod2526a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cod2526a.png) — Irypixel; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cod2526h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cod2526h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm col26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_col26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm col26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_col26h.png) — User34790; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cpv26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cpv26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cpv26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cpv26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cro26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cro26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cro26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cro26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cur26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cur26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cur26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cur26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cze26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cze26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm cze26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_cze26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ecu26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ecu26a.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ecu26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ecu26h.png) — Tarisito; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm egy26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_egy26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm eng26A.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_eng26A.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm eng26H.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_eng26H.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm esp26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_esp26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm esp26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_esp26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm fra26H.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_fra26H.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm fra26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_fra26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ger26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ger26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ger26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ger26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm gha26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_gha26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm gha26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_gha26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm hai26A.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_hai26A.png) — Mateo sou; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit right arm hai26H.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_hai26H.png) — Mateo sou; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit right arm iraq26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_iraq26a.png) — Hashim-afc; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit right arm iraq26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_iraq26h.png) — Hashim-afc; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit right arm irn26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_irn26a.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm irn26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_irn26h.png) — JonasBR; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm jor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_jor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm jor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_jor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm jpn26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_jpn26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm jpn26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_jpn26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm kor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_kor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm kor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_kor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ksa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ksa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ksa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ksa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm mex26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_mex26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm mex26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_mex26h.png) — User34790; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [File:Kit right arm mrc26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_mrc26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm mrc26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_mrc26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ned26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ned26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm ned26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_ned26h.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm nor26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_nor26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm nor26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_nor26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm nze26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_nze26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm nzl26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_nzl26h.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm pan26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_pan26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm pan26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_pan26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm par26A.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_par26A.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit right arm par26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_par26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm por26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_por26a.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit right arm por26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_por26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm qat26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_qat26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm qat26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_qat26h.png) — User34790; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm rsa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_rsa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm rsa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_rsa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm sco26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_sco26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm sco26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_sco26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm sen26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_sen26a.png) —  El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm sen26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_sen26h.png) — Bruno-ban; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [File:Kit right arm sui26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_sui26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm sui26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_sui26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm swe26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_swe26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm swe26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_swe26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm tun26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_tun26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm tun26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_tun26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm tur26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_tur26a.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm tur26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_tur26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm uru26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_uru26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm uru26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_uru26h.png) — El chivista 197207; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm usa26a.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_usa26a.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm usa26h.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm_usa26h.png) — WikipedyjniAK; [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [File:Kit right arm.png](https://commons.wikimedia.org/wiki/File%3AKit_right_arm.png) — See file page; [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/).
